@@ -1,4 +1,4 @@
-# PhaseLens
+# PhaseLenser
 
 PhaseLens assigns each peak in a Raman spectrum to a symmetry name, or marks it as an instrument artifact. For MoS₂, it then reads a layer number from the peaks a physics checker accepted, and it can draw the atomic motion of a matched mode.
 
